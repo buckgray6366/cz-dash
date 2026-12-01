@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-30 21:32 ET",
+ "generatedAt": "2026-12-01 16:29 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
-  "impressions": 2,
+  "impressions": 1,
   "clicks": 0,
   "ctr": 0,
-  "position": 38.5,
-  "queries": 1,
-  "pages_seen": 2
+  "position": 62,
+  "queries": 0,
+  "pages_seen": 1
  },
  "summaries": {
   "1": {
@@ -17,10 +17,10 @@
    "position": 0
   },
   "7": {
-   "impressions": 2,
+   "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 38.5
+   "position": 62
   },
   "28": {
    "impressions": 11,
@@ -36,13 +36,6 @@
   }
  },
  "daily": [
-  {
-   "date": "2026-11-02",
-   "impressions": 0,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-03",
    "impressions": 0,
@@ -238,20 +231,17 @@
    "clicks": 0,
    "ctr": 0,
    "position": 0
+  },
+  {
+   "date": "2026-12-01",
+   "impressions": 0,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 0
   }
  ],
  "hourly": [],
  "geo": [
-  {
-   "cc": "egy",
-   "name": "EGY",
-   "flag": "🏳️",
-   "geo": "",
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 15
-  },
   {
    "cc": "idn",
    "name": "IDN",
@@ -266,15 +256,6 @@
  "device": [
   {
    "keys": [
-    "DESKTOP"
-   ],
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 15
-  },
-  {
-   "keys": [
     "MOBILE"
    ],
    "impressions": 1,
@@ -283,27 +264,8 @@
    "position": 62
   }
  ],
- "topQueries": [
-  {
-   "keys": [
-    "coolizi"
-   ],
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 15
-  }
- ],
+ "topQueries": [],
  "topPages": [
-  {
-   "keys": [
-    "https://trycoolizi.com/de/"
-   ],
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 15
-  },
   {
    "keys": [
     "https://trycoolizi.com/fr/"
@@ -314,15 +276,7 @@
    "position": 62
   }
  ],
- "brand": [
-  {
-   "q": "coolizi",
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 15
-  }
- ],
+ "brand": [],
  "opportunities": [],
  "cannibal": [],
  "indexation": [
@@ -359,7 +313,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-30T23:35:18Z",
    "googleCanonical": "https://trycoolizi.com/de/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   },
   {
    "url": "https://trycoolizi.com/fr/",
@@ -370,9 +326,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-17T03:50:06Z",
    "googleCanonical": "https://trycoolizi.com/fr/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/it/",
@@ -409,9 +363,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-16T08:48:18Z",
    "googleCanonical": "https://trycoolizi.com/nl/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/pt/",
@@ -452,7 +404,7 @@
   "top10": false,
   "top3": false,
   "number1": false,
-  "best_position": 15,
+  "best_position": 99,
   "indexed_pages": 8
  },
  "affiliate": {
