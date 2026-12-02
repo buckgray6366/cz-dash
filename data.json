@@ -1,48 +1,41 @@
 {
- "generatedAt": "2026-12-01 16:29 ET",
+ "generatedAt": "2026-12-02 12:34 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
-  "impressions": 1,
+  "impressions": 2,
   "clicks": 0,
   "ctr": 0,
-  "position": 62,
-  "queries": 0,
-  "pages_seen": 1
+  "position": 53,
+  "queries": 1,
+  "pages_seen": 2
  },
  "summaries": {
   "1": {
-   "impressions": 0,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 0
-  },
-  "7": {
    "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 62
+   "position": 44
   },
-  "28": {
-   "impressions": 11,
+  "7": {
+   "impressions": 2,
    "clicks": 0,
    "ctr": 0,
-   "position": 16.4
+   "position": 53
+  },
+  "28": {
+   "impressions": 12,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 18.7
   },
   "90": {
-   "impressions": 35,
+   "impressions": 36,
    "clicks": 1,
-   "ctr": 2.86,
-   "position": 9.1
+   "ctr": 2.78,
+   "position": 10.1
   }
  },
  "daily": [
-  {
-   "date": "2026-11-03",
-   "impressions": 0,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-04",
    "impressions": 0,
@@ -234,13 +227,26 @@
   },
   {
    "date": "2026-12-01",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "date": "2026-12-02",
    "impressions": 0,
    "clicks": 0,
    "ctr": 0,
    "position": 0
   }
  ],
- "hourly": [],
+ "hourly": [
+  {
+   "hour": "2026-12-01T15:00:00-08:00",
+   "impressions": 1,
+   "clicks": 0
+  }
+ ],
  "geo": [
   {
    "cc": "idn",
@@ -251,9 +257,28 @@
    "clicks": 0,
    "ctr": 0,
    "position": 62
+  },
+  {
+   "cc": "nld",
+   "name": "Netherlands",
+   "flag": "🇳🇱",
+   "geo": "nl",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 44
   }
  ],
  "device": [
+  {
+   "keys": [
+    "DESKTOP"
+   ],
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 44
+  },
   {
    "keys": [
     "MOBILE"
@@ -264,7 +289,17 @@
    "position": 62
   }
  ],
- "topQueries": [],
+ "topQueries": [
+  {
+   "keys": [
+    "coolizi betrouwbaar"
+   ],
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 44
+  }
+ ],
  "topPages": [
   {
    "keys": [
@@ -274,9 +309,26 @@
    "clicks": 0,
    "ctr": 0,
    "position": 62
+  },
+  {
+   "keys": [
+    "https://trycoolizi.com/nl/"
+   ],
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 44
   }
  ],
- "brand": [],
+ "brand": [
+  {
+   "q": "coolizi betrouwbaar",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 44
+  }
+ ],
  "opportunities": [],
  "cannibal": [],
  "indexation": [
@@ -374,9 +426,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-15T02:11:53Z",
    "googleCanonical": "https://trycoolizi.com/pt/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/el/",
@@ -387,9 +437,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-15T01:38:07Z",
    "googleCanonical": "https://trycoolizi.com/el/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   }
  ],
  "funnel": {
@@ -404,7 +452,7 @@
   "top10": false,
   "top3": false,
   "number1": false,
-  "best_position": 99,
+  "best_position": 44,
   "indexed_pages": 8
  },
  "affiliate": {
