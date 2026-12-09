@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-09 00:55 ET",
+ "generatedAt": "2026-12-09 16:20 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
-  "impressions": 1,
+  "impressions": 3,
   "clicks": 0,
   "ctr": 0,
-  "position": 66,
-  "queries": 1,
-  "pages_seen": 1
+  "position": 47.7,
+  "queries": 2,
+  "pages_seen": 2
  },
  "summaries": {
   "1": {
-   "impressions": 0,
+   "impressions": 2,
    "clicks": 0,
    "ctr": 0,
-   "position": 0
+   "position": 38.5
   },
   "7": {
-   "impressions": 1,
+   "impressions": 3,
    "clicks": 0,
    "ctr": 0,
-   "position": 66
+   "position": 47.7
   },
   "28": {
-   "impressions": 13,
+   "impressions": 15,
    "clicks": 0,
    "ctr": 0,
-   "position": 22.3
+   "position": 24.5
   },
   "90": {
-   "impressions": 35,
+   "impressions": 37,
    "clicks": 1,
-   "ctr": 2.86,
-   "position": 12
+   "ctr": 2.7,
+   "position": 13.4
   }
  },
  "daily": [
@@ -231,10 +231,43 @@
    "clicks": 0,
    "ctr": 0,
    "position": 0
+  },
+  {
+   "date": "2026-12-09",
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 38.5
   }
  ],
- "hourly": [],
+ "hourly": [
+  {
+   "hour": "2026-12-09T00:00:00-08:00",
+   "impressions": 2,
+   "clicks": 0
+  }
+ ],
  "geo": [
+  {
+   "cc": "esp",
+   "name": "Spain",
+   "flag": "🇪🇸",
+   "geo": "es",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "cc": "phl",
+   "name": "PHL",
+   "flag": "🏳️",
+   "geo": "",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 47
+  },
   {
    "cc": "usa",
    "name": "USA",
@@ -251,13 +284,22 @@
    "keys": [
     "DESKTOP"
    ],
-   "impressions": 1,
+   "impressions": 3,
    "clicks": 0,
    "ctr": 0,
-   "position": 66
+   "position": 47.7
   }
  ],
  "topQueries": [
+  {
+   "keys": [
+    "coolizi"
+   ],
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 38.5
+  },
   {
    "keys": [
     "is coolizi legit"
@@ -271,6 +313,15 @@
  "topPages": [
   {
    "keys": [
+    "https://trycoolizi.com/de/"
+   ],
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 38.5
+  },
+  {
+   "keys": [
     "https://trycoolizi.com/en/"
    ],
    "impressions": 1,
@@ -280,6 +331,13 @@
   }
  ],
  "brand": [
+  {
+   "q": "coolizi",
+   "impressions": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 38.5
+  },
   {
    "q": "is coolizi legit",
    "impressions": 1,
@@ -324,9 +382,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-30T23:35:18Z",
    "googleCanonical": "https://trycoolizi.com/de/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/fr/",
@@ -337,9 +393,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-12-08T18:48:47Z",
    "googleCanonical": "https://trycoolizi.com/fr/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/it/",
@@ -361,11 +415,9 @@
    "robots": "ALLOWED",
    "fetch": "SUCCESSFUL",
    "indexing": "INDEXING_ALLOWED",
-   "lastCrawl": "2026-11-15T01:40:45Z",
+   "lastCrawl": "2026-12-09T06:35:49Z",
    "googleCanonical": "https://trycoolizi.com/es/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/nl/",
@@ -376,7 +428,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-12-08T00:38:10Z",
    "googleCanonical": "https://trycoolizi.com/nl/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   },
   {
    "url": "https://trycoolizi.com/pt/",
@@ -400,7 +454,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-15T01:38:07Z",
    "googleCanonical": "https://trycoolizi.com/el/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   }
  ],
  "funnel": {
@@ -415,7 +471,7 @@
   "top10": false,
   "top3": false,
   "number1": false,
-  "best_position": 66,
+  "best_position": 38.5,
   "indexed_pages": 8
  },
  "affiliate": {
