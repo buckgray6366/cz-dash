@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-08 15:34 ET",
+ "generatedAt": "2026-12-09 00:55 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
-  "impressions": 2,
+  "impressions": 1,
   "clicks": 0,
   "ctr": 0,
-  "position": 55,
-  "queries": 2,
-  "pages_seen": 2
+  "position": 66,
+  "queries": 1,
+  "pages_seen": 1
  },
  "summaries": {
   "1": {
@@ -17,10 +17,10 @@
    "position": 0
   },
   "7": {
-   "impressions": 2,
+   "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 55
+   "position": 66
   },
   "28": {
    "impressions": 13,
@@ -36,13 +36,6 @@
   }
  },
  "daily": [
-  {
-   "date": "2026-11-10",
-   "impressions": 0,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-11",
    "impressions": 1,
@@ -243,16 +236,6 @@
  "hourly": [],
  "geo": [
   {
-   "cc": "nld",
-   "name": "Netherlands",
-   "flag": "🇳🇱",
-   "geo": "nl",
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 44
-  },
-  {
    "cc": "usa",
    "name": "USA",
    "flag": "🇺🇸",
@@ -268,22 +251,13 @@
    "keys": [
     "DESKTOP"
    ],
-   "impressions": 2,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 55
-  }
- ],
- "topQueries": [
-  {
-   "keys": [
-    "coolizi betrouwbaar"
-   ],
    "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 44
-  },
+   "position": 66
+  }
+ ],
+ "topQueries": [
   {
    "keys": [
     "is coolizi legit"
@@ -303,25 +277,9 @@
    "clicks": 0,
    "ctr": 0,
    "position": 66
-  },
-  {
-   "keys": [
-    "https://trycoolizi.com/nl/"
-   ],
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 44
   }
  ],
  "brand": [
-  {
-   "q": "coolizi betrouwbaar",
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 44
-  },
   {
    "q": "is coolizi legit",
    "impressions": 1,
@@ -418,9 +376,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-12-08T00:38:10Z",
    "googleCanonical": "https://trycoolizi.com/nl/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/pt/",
@@ -444,9 +400,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-15T01:38:07Z",
    "googleCanonical": "https://trycoolizi.com/el/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   }
  ],
  "funnel": {
@@ -461,7 +415,7 @@
   "top10": false,
   "top3": false,
   "number1": false,
-  "best_position": 44,
+  "best_position": 66,
   "indexed_pages": 8
  },
  "affiliate": {
