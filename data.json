@@ -1,48 +1,41 @@
 {
- "generatedAt": "2026-12-13 12:59 ET",
+ "generatedAt": "2026-12-14 03:02 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
   "impressions": 4,
   "clicks": 0,
   "ctr": 0,
-  "position": 37.2,
+  "position": 25.8,
   "queries": 2,
   "pages_seen": 3
  },
  "summaries": {
   "1": {
-   "impressions": 0,
+   "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 0
+   "position": 20
   },
   "7": {
    "impressions": 4,
    "clicks": 0,
    "ctr": 0,
-   "position": 37.2
+   "position": 25.8
   },
   "28": {
-   "impressions": 11,
+   "impressions": 10,
    "clicks": 0,
    "ctr": 0,
-   "position": 33.1
+   "position": 30.2
   },
   "90": {
-   "impressions": 38,
+   "impressions": 32,
    "clicks": 1,
-   "ctr": 2.63,
-   "position": 13.2
+   "ctr": 3.12,
+   "position": 15.9
   }
  },
  "daily": [
-  {
-   "date": "2026-11-15",
-   "impressions": 2,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 41
-  },
   {
    "date": "2026-11-16",
    "impressions": 0,
@@ -234,14 +227,30 @@
   },
   {
    "date": "2026-12-13",
-   "impressions": 0,
+   "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 0
+   "position": 20
   }
  ],
- "hourly": [],
+ "hourly": [
+  {
+   "hour": "2026-12-13T12:00:00-08:00",
+   "impressions": 1,
+   "clicks": 0
+  }
+ ],
  "geo": [
+  {
+   "cc": "aus",
+   "name": "AUS",
+   "flag": "🏳️",
+   "geo": "",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 20
+  },
   {
    "cc": "esp",
    "name": "Spain",
@@ -271,16 +280,6 @@
    "clicks": 0,
    "ctr": 0,
    "position": 47
-  },
-  {
-   "cc": "usa",
-   "name": "USA",
-   "flag": "🇺🇸",
-   "geo": "en",
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 66
   }
  ],
  "device": [
@@ -291,7 +290,7 @@
    "impressions": 4,
    "clicks": 0,
    "ctr": 0,
-   "position": 37.2
+   "position": 25.8
   }
  ],
  "topQueries": [
@@ -306,12 +305,12 @@
   },
   {
    "keys": [
-    "is coolizi legit"
+    "coolizi review"
    ],
    "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 66
+   "position": 20
   }
  ],
  "topPages": [
@@ -340,7 +339,7 @@
    "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 66
+   "position": 20
   }
  ],
  "brand": [
@@ -352,11 +351,11 @@
    "position": 38.5
   },
   {
-   "q": "is coolizi legit",
+   "q": "coolizi review",
    "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 66
+   "position": 20
   }
  ],
  "opportunities": [],
@@ -382,9 +381,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-02T17:59:59Z",
    "googleCanonical": "https://trycoolizi.com/en/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/de/",
@@ -421,7 +418,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-29T15:05:02Z",
    "googleCanonical": "https://trycoolizi.com/it/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   },
   {
    "url": "https://trycoolizi.com/es/",
@@ -471,7 +470,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-15T01:38:07Z",
    "googleCanonical": "https://trycoolizi.com/el/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   }
  ],
  "funnel": {
@@ -486,7 +487,7 @@
   "top10": false,
   "top3": false,
   "number1": false,
-  "best_position": 38.5,
+  "best_position": 20,
   "indexed_pages": 8
  },
  "affiliate": {
