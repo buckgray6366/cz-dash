@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15 20:21 ET",
+ "generatedAt": "2026-12-16 07:34 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
   "impressions": 4,
@@ -36,13 +36,6 @@
   }
  },
  "daily": [
-  {
-   "date": "2026-11-17",
-   "impressions": 0,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-18",
    "impressions": 0,
@@ -234,6 +227,13 @@
   },
   {
    "date": "2026-12-15",
+   "impressions": 0,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-16",
    "impressions": 0,
    "clicks": 0,
    "ctr": 0,
