@@ -1,38 +1,38 @@
 {
- "generatedAt": "2026-12-20 13:35 ET",
+ "generatedAt": "2026-12-20 17:33 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
-  "impressions": 3,
+  "impressions": 4,
   "clicks": 0,
   "ctr": 0,
-  "position": 26,
+  "position": 22.5,
   "queries": 1,
-  "pages_seen": 3
+  "pages_seen": 4
  },
  "summaries": {
   "1": {
-   "impressions": 2,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 29
-  },
-  "7": {
    "impressions": 3,
    "clicks": 0,
    "ctr": 0,
-   "position": 26
+   "position": 23.3
   },
-  "28": {
-   "impressions": 10,
+  "7": {
+   "impressions": 4,
    "clicks": 0,
    "ctr": 0,
-   "position": 34.8
+   "position": 22.5
+  },
+  "28": {
+   "impressions": 11,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 32.7
   },
   "90": {
-   "impressions": 32,
+   "impressions": 33,
    "clicks": 1,
-   "ctr": 3.12,
-   "position": 16.8
+   "ctr": 3.03,
+   "position": 16.6
   }
  },
  "daily": [
@@ -234,10 +234,10 @@
   },
   {
    "date": "2026-12-20",
-   "impressions": 0,
+   "impressions": 1,
    "clicks": 0,
    "ctr": 0,
-   "position": 0
+   "position": 12
   }
  ],
  "hourly": [
@@ -250,9 +250,24 @@
    "hour": "2026-12-19T16:00:00-08:00",
    "impressions": 1,
    "clicks": 0
+  },
+  {
+   "hour": "2026-12-20T06:00:00-08:00",
+   "impressions": 1,
+   "clicks": 0
   }
  ],
  "geo": [
+  {
+   "cc": "arg",
+   "name": "ARG",
+   "flag": "🏳️",
+   "geo": "",
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12
+  },
   {
    "cc": "aus",
    "name": "AUS",
@@ -293,6 +308,15 @@
    "clicks": 0,
    "ctr": 0,
    "position": 26
+  },
+  {
+   "keys": [
+    "MOBILE"
+   ],
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12
   }
  ],
  "topQueries": [
@@ -315,6 +339,15 @@
    "clicks": 0,
    "ctr": 0,
    "position": 20
+  },
+  {
+   "keys": [
+    "https://trycoolizi.com/es/contact/"
+   ],
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12
   },
   {
    "keys": [
@@ -445,7 +478,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-15T02:11:53Z",
    "googleCanonical": "https://trycoolizi.com/pt/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   },
   {
    "url": "https://trycoolizi.com/el/",
