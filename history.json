@@ -1414,5 +1414,13 @@
   "position": 22.5,
   "indexed": 8,
   "best_position": 20
+ },
+ {
+  "date": "2026-12-21",
+  "impressions": 3,
+  "clicks": 0,
+  "position": 23.3,
+  "indexed": 8,
+  "best_position": 99
  }
 ]

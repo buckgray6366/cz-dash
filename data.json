@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-20 21:19 ET",
+ "generatedAt": "2026-12-21 04:08 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
-  "impressions": 4,
+  "impressions": 3,
   "clicks": 0,
   "ctr": 0,
-  "position": 22.5,
-  "queries": 1,
-  "pages_seen": 4
+  "position": 23.3,
+  "queries": 0,
+  "pages_seen": 3
  },
  "summaries": {
   "1": {
+   "impressions": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "position": 12
+  },
+  "7": {
    "impressions": 3,
    "clicks": 0,
    "ctr": 0,
    "position": 23.3
-  },
-  "7": {
-   "impressions": 4,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 22.5
   },
   "28": {
    "impressions": 11,
@@ -36,13 +36,6 @@
   }
  },
  "daily": [
-  {
-   "date": "2026-11-22",
-   "impressions": 0,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-23",
    "impressions": 1,
@@ -242,16 +235,6 @@
  ],
  "hourly": [
   {
-   "hour": "2026-12-19T05:00:00-08:00",
-   "impressions": 1,
-   "clicks": 0
-  },
-  {
-   "hour": "2026-12-19T16:00:00-08:00",
-   "impressions": 1,
-   "clicks": 0
-  },
-  {
    "hour": "2026-12-20T06:00:00-08:00",
    "impressions": 1,
    "clicks": 0
@@ -267,16 +250,6 @@
    "clicks": 0,
    "ctr": 0,
    "position": 12
-  },
-  {
-   "cc": "aus",
-   "name": "AUS",
-   "flag": "🏳️",
-   "geo": "",
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 20
   },
   {
    "cc": "fra",
@@ -304,10 +277,10 @@
    "keys": [
     "DESKTOP"
    ],
-   "impressions": 3,
+   "impressions": 2,
    "clicks": 0,
    "ctr": 0,
-   "position": 26
+   "position": 29
   },
   {
    "keys": [
@@ -319,27 +292,8 @@
    "position": 12
   }
  ],
- "topQueries": [
-  {
-   "keys": [
-    "coolizi review"
-   ],
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 20
-  }
- ],
+ "topQueries": [],
  "topPages": [
-  {
-   "keys": [
-    "https://trycoolizi.com/en/"
-   ],
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 20
-  },
   {
    "keys": [
     "https://trycoolizi.com/es/contact/"
@@ -368,15 +322,7 @@
    "position": 1
   }
  ],
- "brand": [
-  {
-   "q": "coolizi review",
-   "impressions": 1,
-   "clicks": 0,
-   "ctr": 0,
-   "position": 20
-  }
- ],
+ "brand": [],
  "opportunities": [],
  "cannibal": [],
  "indexation": [
@@ -413,7 +359,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-11-30T23:35:18Z",
    "googleCanonical": "https://trycoolizi.com/de/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   },
   {
    "url": "https://trycoolizi.com/fr/",
@@ -461,9 +409,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-12-08T00:38:10Z",
    "googleCanonical": "https://trycoolizi.com/nl/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/pt/",
@@ -504,7 +450,7 @@
   "top10": false,
   "top3": false,
   "number1": false,
-  "best_position": 20,
+  "best_position": 99,
   "indexed_pages": 8
  },
  "affiliate": {
