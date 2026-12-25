@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25 09:53 ET",
+ "generatedAt": "2026-12-25 15:38 ET",
  "property": "sc-domain:trycoolizi.com",
  "summary": {
   "impressions": 4,
@@ -390,9 +390,7 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-12-23T01:58:40Z",
    "googleCanonical": "https://trycoolizi.com/en/",
-   "sitemaps": [
-    "https://trycoolizi.com/sitemap.xml"
-   ]
+   "sitemaps": []
   },
   {
    "url": "https://trycoolizi.com/de/",
@@ -442,7 +440,9 @@
    "indexing": "INDEXING_ALLOWED",
    "lastCrawl": "2026-12-09T06:35:49Z",
    "googleCanonical": "https://trycoolizi.com/es/",
-   "sitemaps": []
+   "sitemaps": [
+    "https://trycoolizi.com/sitemap.xml"
+   ]
   },
   {
    "url": "https://trycoolizi.com/nl/",
